@@ -1,0 +1,11 @@
+{
+  "tenant": "demo-tenant",
+  "request_id": "synthetic-b",
+  "owner": "demo-owner-b",
+  "meta": {"a/b": {"~key": "new"}},
+  "items": ["beta", "alpha", "gamma"],
+  "id": "demo-001",
+  "count": 1.0,
+  "active": 0,
+  "added": null
+}

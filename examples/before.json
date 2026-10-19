@@ -1,0 +1,11 @@
+{
+  "active": false,
+  "count": 1,
+  "id": "demo-001",
+  "items": ["alpha", "beta"],
+  "meta": {"a/b": {"~key": "old"}},
+  "obsolete": null,
+  "owner": "demo-owner-a",
+  "request_id": "synthetic-a",
+  "tenant": "demo-tenant"
+}
