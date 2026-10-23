@@ -1,0 +1,12 @@
+{
+  "name": "demo_before",
+  "services": {
+    "db": {
+      "image": "postgres:17",
+      "volumes": [
+        {"type": "volume", "source": "dbdata", "target": "/var/lib/postgresql/data", "volume": {}}
+      ]
+    }
+  },
+  "volumes": {"dbdata": {"name": "demo_fixed_data"}}
+}
