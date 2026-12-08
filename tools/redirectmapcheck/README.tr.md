@@ -68,4 +68,4 @@ Yanlış argümanlar argparse tarafından stderr'e kullanım metniyle yazılır;
 
 Kanonik kontrol `python -B -m unittest discover -s tests -v`. 45 test, sentetik fixture'lar ve 100 deterministik küçük rastgele grafiği bağımsız basit izleme ile karşılaştırır. Python socket audit olayları testlerde ve CLI alt süreçlerinde hata verir; hiçbir gerçek hedef kullanılmaz. Ağ engelinin aktif olduğu da yerel socket oluşturma girişiminin reddedilmesiyle doğrulanır. Kaynağın SHA-256 ve mtime değeri okuma sonrasında aynı kalır. Kaynak ve ZIP'ten çıkartılan dağıtım aynı testlerle ayrı doğrulandı. Test platformu ve kapsamı [QA](QA.md) içindedir. Bu yerel doğrulamadır; GitHub CI sonucu değildir.
 
-MIT lisansı. Copyright (c) 2026 Muhammet Sarıdoğan. [LICENSE](LICENSE) dosyasına bakın. Depo: [Muhammet0-1/RedirectMapCheck](https://github.com/Muhammet0-1/RedirectMapCheck).
+MIT lisansı. Copyright (c) 2026 Muhammet Sarıdoğan. [LICENSE](LICENSE) dosyasına bakın. Depo: [Muhammet0-1/lordms-devtools](https://github.com/Muhammet0-1/lordms-devtools/tree/main/tools/redirectmapcheck).

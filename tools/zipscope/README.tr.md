@@ -7,7 +7,7 @@ karşılaştırır. Çevrimdışı çalışır; yalnız Python standart kütüph
 MIT lisanslıdır; LICENSE dosyasını oku. Sonuç 0 olduğunda söylenebilecek
 şey **envanter listeyle uyumlu** ifadesidir. İçeriğin güvenliği kanıtlanmaz.
 
-Kaynak: https://github.com/Muhammet0-1/ZipScope
+Kaynak: https://github.com/Muhammet0-1/lordms-devtools/tree/main/tools/zipscope
 İndirme: https://lordms.net/downloads/zipscope-1-0-0.zip
 
 ## Başlangıç

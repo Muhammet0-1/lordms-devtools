@@ -66,4 +66,4 @@ Argparse usage errors go to stderr as usage text, even if JSON was requested; th
 
 Canonical check: `python -B -m unittest discover -s tests -v`. The 45 tests cover synthetic cases and compare 100 deterministic small random graphs with an independent simple walker. Python socket audit events fail in the test process and CLI children; no real target is used. A test verifies the guard itself by rejecting local socket creation. Input SHA-256 and mtime remain unchanged. The source and extracted distribution were independently tested with the same suite. See [QA](QA.md) for the tested platform and scope. This is local validation, not a GitHub CI result.
 
-MIT License. Copyright (c) 2026 Muhammet Sarıdoğan. See [LICENSE](LICENSE). Repository: [Muhammet0-1/RedirectMapCheck](https://github.com/Muhammet0-1/RedirectMapCheck).
+MIT License. Copyright (c) 2026 Muhammet Sarıdoğan. See [LICENSE](LICENSE). Repository: [Muhammet0-1/lordms-devtools](https://github.com/Muhammet0-1/lordms-devtools/tree/main/tools/redirectmapcheck).

@@ -6,7 +6,7 @@ allowlist. Standard-library-only, offline Python CLI. Turkish: [README.tr.md](RE
 Released under the MIT license; see LICENSE. A match means **inventory
 matches policy**, not that a ZIP is safe, clean, valid, or suitable for execution.
 
-Source: https://github.com/Muhammet0-1/ZipScope
+Source: https://github.com/Muhammet0-1/lordms-devtools/tree/main/tools/zipscope
 Download: https://lordms.net/downloads/zipscope-1-0-0.zip
 
 ## Quick start

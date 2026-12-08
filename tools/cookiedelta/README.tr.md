@@ -30,6 +30,6 @@ Tek ASCII başlık, 8192 karakter, 64 öznitelik; tam ve tırnaksız REDACTED de
 
 Secure, HttpOnly, SameSite, Partitioned ve belgelenmiş dört önek için inceleme notları vardır. Sunucunun canonical önek yazımı ile user-agent eşlemesi ayrıdır. Arşivdeki [6265bis-22 Internet-Draft §4.1.3/§5.4](https://www.ietf.org/archive/id/draft-ietf-httpbis-rfc6265bis-22.html#section-5.4), __Secure- ve __Host- aileleri için user-agent eşlemesini harf duyarsız tanımlar. Araç farklı harfli bu varyantlara koşullu bağlam uyarısı verir, ismi değiştirmez ve bu draft kuralını __Http- ailesine genişletmez. Bu arşiv çalışma taslağı nihai RFC değildir. HTTPS kökeni ve tarayıcı desteği başlık metninden kanıtlanamaz. Araç çerez okumaz, ağ/sunucu çağrısı, depolama, girdi günlüğü, analitik, puanlama veya otomatik düzeltme yapmaz. Güvenlik garantisi vermez. Benzer araçlar vardır; özgünlük iddiası yoktur.
 
-Geliştirmede `npm test` sentetik testleri çalıştırır; `npm run build` dört arayüz dosyasını dist klasörüne kopyalar. Çalıştırılan ortam ve sonuçlar `QA.md` içindedir. Bu yeni depo için lisans seçilmedi; önceki bir projenin lisansı devralınmadı.
+Geliştirmede `npm test` sentetik testleri çalıştırır; `npm run build` dört arayüz dosyasını dist klasörüne kopyalar. Çalıştırılan ortam ve sonuçlar `QA.md` içindedir. Lisans: MIT, ayrıntı [LICENSE](LICENSE) dosyasında.
 
 Kaynak kontrolü: 7 Kasım 2026. [MDN Set-Cookie](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie) · [Benzer karşılaştırıcı](https://toolsorcerer.com/http_header_inspector).

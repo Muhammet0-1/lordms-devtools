@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  python-tools:
+    name: ${{ matrix.tool }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        tool: [assetcase, composevolumecheck, envcontract, json-response-diff, redirectmapcheck, zipscope]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - name: Unit tests
+        working-directory: tools/${{ matrix.tool }}
+        run: python -B -m unittest discover -s tests -v
+
+  backupcompare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - name: Development suite
+        working-directory: tools/backupcompare
+        run: python -B ci/run_tests.py --suite development
+      - name: Independent suite
+        working-directory: tools/backupcompare
+        run: python -B ci/run_tests.py --suite independent
+
+  cookiedelta:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Core tests
+        working-directory: tools/cookiedelta
+        run: node tests/core.test.cjs

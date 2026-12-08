@@ -33,6 +33,6 @@ Only the cookie value is forced to a placeholder. Cookie names and attributes ma
 
 Node.js is needed only to run `npm test` and `npm run build`. The latter copies four files into `dist/`; there are no dependencies. The supported Node range in package.json is a requirement, not a claim of tests on all those versions. See `QA.md` for the actual test environment and evidence. Tests use synthetic data only.
 
-No reuse license has been selected for this new repository; it does not inherit a previous project's license.
+MIT License. See [LICENSE](LICENSE).
 
 Sources checked 7 November 2026: [MDN Set-Cookie](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie). Existing comparator: [ToolSorcerer](https://toolsorcerer.com/http_header_inspector).
