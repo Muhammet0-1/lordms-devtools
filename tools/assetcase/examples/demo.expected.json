@@ -1,0 +1,59 @@
+{
+  "counts": {
+    "checked": 4,
+    "entries": 6,
+    "excluded": 0,
+    "html_discovered": 1,
+    "html_read": 1,
+    "references_total": 4
+  },
+  "exclusions": {},
+  "exit_code": 1,
+  "findings": {
+    "case_mismatch": 1,
+    "missing": 1
+  },
+  "issues": [],
+  "limitations": [
+    "CSS files and their url()/@import are not parsed",
+    "srcset, dynamic JavaScript, framework routing and server rewrites are not evaluated",
+    "HTMLParser is not a browser or HTML conformance validator",
+    "Asset contents, MIME types, rendering, network and site security are not checked",
+    "Use a stable, trusted local snapshot; this is not a hostile concurrent-filesystem sandbox"
+  ],
+  "results": [
+    {
+      "kind": "link.href",
+      "line": 4,
+      "path": "$ROOT/css/site.css",
+      "source": "$ROOT/index.html",
+      "status": "exact"
+    },
+    {
+      "candidate": "$ROOT/assets/Logo.png",
+      "kind": "img.src",
+      "line": 6,
+      "path": "$ROOT/assets/logo.png",
+      "source": "$ROOT/index.html",
+      "status": "case_mismatch"
+    },
+    {
+      "kind": "img.src",
+      "line": 7,
+      "path": "$ROOT/assets/hero.png",
+      "source": "$ROOT/index.html",
+      "status": "missing"
+    },
+    {
+      "kind": "script.src",
+      "line": 8,
+      "path": "$ROOT/app.js",
+      "source": "$ROOT/index.html",
+      "status": "exact"
+    }
+  ],
+  "schema_version": 1,
+  "status": "path_findings",
+  "tool": "AssetCase",
+  "version": "1.0.0"
+}
