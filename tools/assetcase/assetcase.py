@@ -5,6 +5,7 @@ No network, shell, mutation, asset content reads, symlink following or URL fetch
 POSIX directory descriptors anchor every read; unsupported platforms fail closed.
 """
 import argparse
+import encodings.utf_8_sig  # preload: read_html decodes utf-8-sig; lazy codec import would open a .pyc mid-scan
 from collections import Counter
 from dataclasses import dataclass
 from html.parser import HTMLParser
